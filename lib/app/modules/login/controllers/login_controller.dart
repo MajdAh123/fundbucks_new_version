@@ -181,12 +181,6 @@ class LoginController extends GetxController {
     Get.updateLocale(Locale(lan));
   }
 
-  void changeTheme() {
-    final themeController = Get.find<ThemeController>();
-    themeController.toggleTheme();
-    update();
-  }
-
   void login() {
     setIsLoading(true);
     final FormData _formData = FormData({

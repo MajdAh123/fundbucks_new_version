@@ -14,19 +14,19 @@ class CountriesPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        backgroundColor: ThemeController.to.isDarkMode.isTrue
+        backgroundColor: ThemeController.to.getIsDarkMode
             ? containerColorDarkTheme
             : Colors.white,
         appBar: AppBar(
           title: Text(
             "select_nationalty".tr,
             style: TextStyle(
-                color: ThemeController.to.isDarkMode.isTrue
+                color: ThemeController.to.getIsDarkMode
                     ? Colors.grey
                     : Colors.black),
           ),
           iconTheme: IconThemeData(
-              color: ThemeController.to.isDarkMode.isTrue
+              color: ThemeController.to.getIsDarkMode
                   ? Colors.grey
                   : Colors.black),
         ),
@@ -97,7 +97,7 @@ class CountriesPage extends StatelessWidget {
                                         fontSize: 16.sp,
                                         fontWeight: FontWeight.w500,
                                         color:
-                                            ThemeController.to.isDarkMode.isTrue
+                                            ThemeController.to.getIsDarkMode
                                                 ? Colors.grey
                                                 : Colors.black),
                                   ),
@@ -105,7 +105,7 @@ class CountriesPage extends StatelessWidget {
                                     countryNational.countryCode!,
                                     style: TextStyle(
                                         color:
-                                            ThemeController.to.isDarkMode.isTrue
+                                            ThemeController.to.getIsDarkMode
                                                 ? Colors.grey
                                                 : Colors.black),
                                   ),

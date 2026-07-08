@@ -1,7 +1,6 @@
 import 'package:fundbucks/app/modules/home/controllers/profile_controller.dart';
 import 'package:fundbucks/app/modules/theme_controller.dart';
 import 'package:fundbucks/app/utils/utils.dart';
-import 'package:dark_light_button/dark_light_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -95,67 +94,6 @@ class ProfileAccountInformationWidget extends GetView<ProfileController> {
               )
             ],
           ),
-          Column(
-            children: [
-              // Container(
-              //   padding: EdgeInsets.symmetric(horizontal: 8, vertical: 0),
-              //   decoration: BoxDecoration(
-              //     borderRadius: BorderRadius.circular(20),
-              //     border: Border.all(
-              //         color: ThemeController.to.getIsDarkMode
-              //             ? unselectedBottomBarItemColorDarkTheme
-              //             : unselectedBottomBarItemColorLightTheme,
-              //         width: 2
-              //         // top: BorderSide(
-              //         //     color: ThemeController.to.getIsDarkMode
-              //         //         ? mainColorDarkTheme
-              //         //         : mainColor,
-              //         //     width: 2),
-              //         // bottom: BorderSide(
-
-              //         // color:
-              //         // ThemeController.to.getIsDarkMode
-              //         //     ? bottomBarItemColorDarkTheme
-              //         //     : mainColor,
-              //         // width: 2)
-              //         ),
-              //   ),
-              //   child: Row(
-              //     mainAxisAlignment: MainAxisAlignment.center,
-              //     crossAxisAlignment: CrossAxisAlignment.center,
-              //     mainAxisSize: MainAxisSize.min,
-              //     children: [
-              //       Container(
-              //         margin: EdgeInsets.only(top: 3.h),
-              //         child: Text(
-              //           "${controller.homeController.getUser()?.account_number.toString()}",
-              //           style: TextStyle(
-              //             fontSize: 12.sp,
-              //             letterSpacing: 2,
-              //             // fontWeight: FontWeight.bold,
-              //             color: ThemeController.to.getIsDarkMode
-              //                 ? unselectedBottomBarItemColorDarkTheme
-              //                 : unselectedBottomBarItemColorLightTheme,
-              //           ),
-              //           textAlign: TextAlign.center,
-              //         ),
-              //       ),
-              //     ],
-              //   ),
-              // ),
-              // SizedBox(height: 4.h),
-              DarlightButton(
-                type: Darlights.DarlightTwo,
-                onChange: (ThemeMode theme) {
-                  controller.changeTheme(theme == ThemeMode.dark);
-                },
-                options: DarlightTwoOption(
-                  lightBackGroundColor: Colors.transparent,
-                  darkBackGroundColor: Colors.transparent,
-                ),
-              ),
-            ],
-          )
         ],
       ),
     );

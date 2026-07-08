@@ -41,7 +41,7 @@ class VerifyView extends GetView<VerifyController> {
                             fontSize: 17.sp,
                           ),
                           decoration: InputDecoration(),
-                          cursorColor: ThemeController.to.isDarkMode.value
+                          cursorColor: ThemeController.to.getIsDarkMode
                               ? Color(0xFF004366)
                               : mainColor,
                           // controller: controller.getOtpTextFieldController(),

@@ -1,4 +1,3 @@
-import 'dart:io';
 // import 'package:app/generated/generated.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:fl_country_code_picker/fl_country_code_picker.dart';
@@ -42,7 +41,6 @@ Future<void> main() async {
   Get.put<FontController>(FontController(), permanent: true); // NEW
 
   final presistentData = Get.find<PresistentData>();
-  var isDark = presistentData.getDarkMode() ?? false;
 
   // Apply the last known screenshot-protection state immediately on cold
   // start, before checkUpdate()'s network response arrives, so sensitive
@@ -65,30 +63,12 @@ Future<void> main() async {
     );
   };
 
-  if (!Platform.isIOS) {
-    SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle(
-        // systemNavigationBarDividerColor: mainColor,
-
-        statusBarIconBrightness: isDark ? Brightness.dark : Brightness.light,
-        statusBarColor: isDark ? mainColorDarkTheme : mainColor,
-        systemNavigationBarColor: mainColor,
-        systemNavigationBarDividerColor: mainColor));
-  } else {
-    SystemChrome.setSystemUIOverlayStyle(
-      isDark
-          ? SystemUiOverlayStyle(
-              statusBarColor: mainColorDarkTheme,
-              statusBarIconBrightness: Brightness.dark,
-              systemNavigationBarColor: mainColorDarkTheme,
-              systemNavigationBarDividerColor: mainColorDarkTheme)
-          : SystemUiOverlayStyle(
-              statusBarColor: mainColor,
-              statusBarIconBrightness: Brightness.light,
-              systemNavigationBarColor: mainColor,
-              systemNavigationBarDividerColor: mainColor),
-              
-    );
-  }
+  SystemChrome.setSystemUIOverlayStyle(SystemUiOverlayStyle(
+    statusBarColor: mainColorDarkTheme,
+    statusBarIconBrightness: Brightness.dark,
+    systemNavigationBarColor: mainColorDarkTheme,
+    systemNavigationBarDividerColor: mainColorDarkTheme,
+  ));
 
   tz.initializeTimeZones();
   tz.setLocalLocation(tz.getLocation("Asia/Kuwait"));
@@ -101,7 +81,6 @@ Future<void> main() async {
       builder: (context, child) {
         final languageController = Get.find<LanguageController>();
         languageController.setLanguage('ar');
-        final brightness = MediaQuery.platformBrightnessOf(context);
 
         final themeController = Get.find<ThemeController>();
         final fontController = Get.find<FontController>(); // NEW
@@ -123,12 +102,7 @@ Future<void> main() async {
                   CountryLocalizations.delegate,
                 ],
                 
-                theme: themeController.lightTheme,
-                darkTheme: themeController.darkTheme,
-                themeMode: (presistentData.getDarkMode() ??
-                        (brightness == Brightness.dark))
-                    ? ThemeMode.dark
-                    : ThemeMode.light,
+                theme: themeController.darkTheme,
                 home: GetBuilder<GlobalNotificationController>(
                   init: Get.find<GlobalNotificationController>(),
                   builder: (_) => child ?? SizedBox(),

@@ -1,6 +1,5 @@
 import 'package:fundbucks/app/modules/home/controllers/home_controller.dart';
 import 'package:fundbucks/app/modules/home/controllers/operation_controller.dart';
-import 'package:fundbucks/app/modules/theme_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -53,17 +52,6 @@ class SettingController extends GetxController {
     Get.find<OperationController>().getPortfolios();
     // Get.lazyPut(() => HomeController(authProvider: Auth));
 
-  }
-
-  void changeTheme(bool? themeMode) {
-    if (themeMode == null) {
-      return;
-    }
-
-    final themeController = Get.find<ThemeController>();
-    themeController.toggleTheme();
-
-    Get.forceAppUpdate();
   }
 
   void initNotifications() {

@@ -326,7 +326,7 @@ class ChatBubbleWidget extends StatelessWidget {
                                               attachment!,
                                             )),
                                         color:
-                                            ThemeController.to.isDarkMode.isTrue
+                                            ThemeController.to.getIsDarkMode
                                                 ? containerColorDarkTheme
                                                 : Colors.grey[300]!,
                                         tail: true,
@@ -338,7 +338,7 @@ class ChatBubbleWidget extends StatelessWidget {
                                         child: CircleAvatar(
                                           radius: 22,
                                           backgroundColor: ThemeController
-                                                  .to.isDarkMode.isTrue
+                                                  .to.getIsDarkMode
                                               ? mainColorDarkTheme
                                               : mainColor,
                                           child: Padding(
@@ -556,7 +556,7 @@ class ChatBubbleWidget extends StatelessWidget {
                       : "\n         $message\n",
               color: isme
                   ? mainColor
-                  : ThemeController.to.isDarkMode.isTrue
+                  : ThemeController.to.getIsDarkMode
                       ? containerColorDarkTheme
                       : Colors.grey[300]!,
               tail: true,
@@ -584,7 +584,7 @@ class ChatBubbleWidget extends StatelessWidget {
               top: 0,
               child: CircleAvatar(
                 radius: 22,
-                backgroundColor: ThemeController.to.isDarkMode.isTrue
+                backgroundColor: ThemeController.to.getIsDarkMode
                     ? mainColorDarkTheme
                     : mainColor,
                 child: Padding(

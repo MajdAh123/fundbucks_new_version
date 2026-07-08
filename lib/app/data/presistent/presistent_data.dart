@@ -14,7 +14,6 @@ class PresistentData extends GetxController {
   final String rememberMe = 'REMEMBER_ME';
   final String notifications = 'NOTIFICATIONS';
   final String tooManyAttempts = 'TOO_MANY_ATTEMPTS';
-  final String darkMode = 'DARK_MODE';
   final String localAuth = 'local_Auth';
   final String isFirstTime = 'IS_FIRST_TIME';
   final String isShowTour = 'IS_SHOW_TOUR';
@@ -55,10 +54,6 @@ class PresistentData extends GetxController {
       box.write(this.rememberMe, rememberMe);
 
   bool? getRememberMe() => box.read(rememberMe);
-
-  bool? getDarkMode() => box.read(darkMode);
-
-  void writeDarkMode(bool darkMode) => box.write(this.darkMode, darkMode);
 
   bool? getNotifications() => box.read(notifications);
 

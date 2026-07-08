@@ -1,8 +1,6 @@
 import 'package:flutter/animation.dart';
 import 'package:flutter/material.dart';
 
-// bool isDarkMode = ThemeController.to.isDarkMode.value;
-
 // Color mainColor = const Color(0xFF0579B5);
 Color mainColor = const Color(0xFF0478B2);
 Color secondaryColor = const Color(0xFF882A73);
@@ -35,17 +33,17 @@ Color inActiveReportText = const Color(0xFF892676);
 Color greyReportBackground = const Color(0xFFe8e8e8);
 Color greyReportText = const Color(0xFF9d9d9d);
 
-// Dark theme
-Color mainColorDarkTheme = const Color(0xFF004366);
+// Single app-wide dark theme (see plan for target palette rationale)
+Color mainColorDarkTheme = const Color(0xFF11213B);
 Color eyeIconColorDarkTheme = const Color(0xFFCECECE);
-Color containerColorDarkTheme = const Color(0xFF35383F);
-Color unselectedBottomBarItemColorDarkTheme = const Color(0xFFCECECE);
-Color textPrimaryColorDarkTheme = Color.fromARGB(255, 0, 95, 153);
-Color bottomBarItemColorDarkTheme = const Color(0xFF00A8FF);
-Color chartLinesColorDarkTheme = const Color(0xFF4F4F4F);
-Color chartCircleColorDarkTheme = const Color(0xFF002C46);
-Color backgroundColorDarkTheme = const Color(0xFF181A20);
-Color secondaryColorDarkTheme = Color.fromARGB(255, 81, 25, 69);
+Color containerColorDarkTheme = const Color(0xFF141A2A);
+Color unselectedBottomBarItemColorDarkTheme = const Color(0xFF8A93A6);
+Color textPrimaryColorDarkTheme = const Color(0xFFFFFFFF);
+Color bottomBarItemColorDarkTheme = const Color(0xFF2DD4BF);
+Color chartLinesColorDarkTheme = const Color(0xFF232B3F);
+Color chartCircleColorDarkTheme = const Color(0xFF0F1526);
+Color backgroundColorDarkTheme = const Color(0xFF0A0E17);
+Color secondaryColorDarkTheme = const Color(0xFF8B5CF6);
 
 // Color fixedIncomeWallet = Color.fromARGB(255, 131, 198, 240);
 // Color flexibleWallet = const Color(0xffFCD34D);
